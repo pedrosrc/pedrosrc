@@ -8,7 +8,7 @@
 
 
 <p align="left">
-  💻 Graduate of System Analysis and Development at Estácio.
+  💻 Post Graduate of Software Architecture at FIAP.
 </p>
 <p align="left">
   👨‍💻  I’m currently working in news projects</p>
